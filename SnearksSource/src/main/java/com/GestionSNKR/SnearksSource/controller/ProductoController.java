@@ -34,19 +34,19 @@ public class ProductoController {
         return ResponseEntity.ok(productos);
     }
 
-    @GetMapping("/categoria/jordan")
-    public ResponseEntity<List<Producto>> obtenerCategoriaJordan() {
-        List<Producto> productos = productoService.obtenerPorCategoria("jordan");
+    @GetMapping("/categoria/arabe")
+    public ResponseEntity<List<Producto>> obtenerCategoriaArabe() {
+        List<Producto> productos = productoService.obtenerPorCategoria("Árabe");
         return ResponseEntity.ok(productos);
     }
-    @GetMapping("/categoria/sports")
-    public ResponseEntity<List<Producto>> obtenerCategoriaSports() {
-        List<Producto> productos = productoService.obtenerPorCategoria("Nike Sports");
+    @GetMapping("/categoria/disenador")
+    public ResponseEntity<List<Producto>> obtenerCategoriaDisenador() {
+        List<Producto> productos = productoService.obtenerPorCategoria("Diseñador");
         return ResponseEntity.ok(productos);
     }
-    @GetMapping("/categoria/urban")
-    public ResponseEntity<List<Producto>> obtenerCategoriaUrban() {
-        List<Producto> productos = productoService.obtenerPorCategoria("Nike Urbano");
+    @GetMapping("/categoria/nicho")
+    public ResponseEntity<List<Producto>> obtenerCategoriaNicho() {
+        List<Producto> productos = productoService.obtenerPorCategoria("Nicho");
         return ResponseEntity.ok(productos);
     }
 
